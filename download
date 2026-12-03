@@ -1,0 +1,17 @@
+# build output
+bin/
+obj/
+build/
+*.dll
+*.pdb
+
+# test artefacts
+*.png
+*.log
+ui.log
+
+# ide / user
+.vs/
+*.user
+*.suo
+.idea/
